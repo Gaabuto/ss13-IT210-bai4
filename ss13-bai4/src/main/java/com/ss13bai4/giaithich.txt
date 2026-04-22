@@ -1,0 +1,3 @@
+Native phụ thuộc vào db nên khá khó bảo trì, nhưng dễ tối ưu, HQL dễ bảo trì, khả năng link cao
+
+HQL an toàn hơn khi đổi Database vì hibernate sẽ tự translate HQL để khiến SQL phù hợp DB
